@@ -41,12 +41,14 @@ Will climate change be a factor in raising food prices?
 **3.0 Possible Data Sets (Tyler)**
 Describe two possible data sets that you might work with. Include name, short description [30-60 words], link, and number of observations and number of attributes.
 
-## Climate Change: Earth Surface Temperature Data in Major Cities
+** Climate Change: Earth Surface Temperature Data in Major Cities**
     Contains city name, country name, longitude and latitude with its average temperature and error each month from 1849-2013. The data set contains 239,178 observations and 7 attributes.
 https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data
-## Global Food Prices
+
+**Global Food Prices**
     Contains country and locality information, date, and price within several markets and market types for a list of commodities. Prices are listed in their relative currencies, and the sources are listed as well. The data set has 743,915 observations and 18 attributes, however many of those attributes overlap, as one is merely an ID number for its adjacent.
  https://www.kaggle.com/jboysen/global-food-prices
+
 **Info visualizations (Ethan)**
 Present two possible information visualizations that might help you address the problem. In two captions, describe how they work [30-100 words]
 

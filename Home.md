@@ -21,7 +21,8 @@ The stakeholders within this situation are the people who food prices are releva
 (60-100 words)
 
 There are varying levels of doubt about the effects or even existence of climate change. A typical counterpoint against climate change legislation is the fact that it limits industry, and by extension, the many affected by industry growth. However, these same people could suffer effects far outweighing those of industry limitation in the near future, yet the legitimacy of these effects is still struggling to be recognized in legislation.
-Why does it matter? (Nat)
+
+**Why does it matter? (Nat)**
 (60-100 words)
 
 If the scope of climate change extends to food prices, then many countries will find themselves at an extreme disadvantage in the global market, and citizens of those countries that depend on their natural resources for food could go hungry, heavily increasing the need for a solution to world hunger. While it is already prevalent in the United States that a discrepancy exists between reasonably priced food and its quality, this change would create yet another opportunity for companies to wedge a gap between the upper class and the middle and lower class, creating more divide than our nation already faces.

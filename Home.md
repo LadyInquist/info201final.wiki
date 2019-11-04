@@ -1,5 +1,5 @@
 # Project Proposal
-Code Name** : TECC-F**
+**Code Name** : TECC-F
 
 **Working Title**: The Effect of Climate Change on Food Prices
 
